@@ -21,7 +21,7 @@ public class Bloco {
 
     @ManyToOne
     @JoinColumn(name = "atividade_id")
-    Atividade atividade = new Atividade();
+    Atividade atividade;
 
     public Bloco() {
     }

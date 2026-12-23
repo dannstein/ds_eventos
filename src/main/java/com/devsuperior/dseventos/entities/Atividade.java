@@ -17,7 +17,7 @@ public class Atividade {
 
     @ManyToOne
     @JoinColumn(name = "categoria_id")
-    Categoria categoria = new Categoria();
+    Categoria categoria;
 
     @OneToMany(mappedBy = "atividade")
     List<Bloco> blocos = new ArrayList<>();
