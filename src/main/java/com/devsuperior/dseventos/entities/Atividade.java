@@ -17,13 +17,13 @@ public class Atividade {
 
     @ManyToOne
     @JoinColumn(name = "categoria_id")
-    Categoria categoria;
+    private Categoria categoria;
 
     @OneToMany(mappedBy = "atividade")
-    List<Bloco> blocos = new ArrayList<>();
+    private List<Bloco> blocos = new ArrayList<>();
 
     @ManyToMany(mappedBy = "atividades")
-    Set<Participante> participantes = new HashSet<>();
+    private Set<Participante> participantes = new HashSet<>();
 
     public Atividade() {
     }

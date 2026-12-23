@@ -21,7 +21,7 @@ public class Bloco {
 
     @ManyToOne
     @JoinColumn(name = "atividade_id")
-    Atividade atividade;
+    private Atividade atividade;
 
     public Bloco() {
     }
